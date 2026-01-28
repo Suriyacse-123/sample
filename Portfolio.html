@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+:root {
+    --primary: #6366f1;
+    --secondary: #22c55e;
+    --accent: #f97316;
+    --dark: #0f172a;
+    --light: #f8fafc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+    color: var(--dark);
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    color: white;
+    padding: 25px 50px;
+    position: sticky;
+    top: 0;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    padding: 70px 60px;
+}
+
+.section-title {
+    remembered
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: var(--primary);
+    text-align: center;
+}
+
+/* ===== ABOUT ===== */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about img {
+    width: 220px;
+    border-radius: 50%;
+    border: 6px solid var(--primary);
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ===== SKILLS ===== */
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.skill {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.skill:hover {
+    transform: translateY(-6px);
+    background: var(--primary);
+    color: white;
+}
+
+/* ===== PROJECTS ===== */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.project {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.project h3 {
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+/* ===== RESUME ===== */
+.resume {
+    text-align: center;
+}
+
+.resume a {
+    display: inline-block;
+    padding: 14px 30px;
+    background: var(--secondary);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.resume a:hover {
+    background: #16a34a;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: white;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.contact p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: var(--dark);
+    color: #cbd5f5;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 800px) {
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>M.SURIYANANDHINI</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+
+    <img src="photo.jpg.png" alt="My Photo" class="profile-pic">
+
+    <p>
+        Hi, I am a beginner Web Developer learning HTML, CSS and JavaScript.
+        This landing page is part of my internship project to improve my
+        front-end development skills.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Git & GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Landing Page</h3>
+            <p>Responsive landing page using HTML and CSS.</p>
+        </div>
+        <div class="project">
+            <h3>Calculator</h3>
+            <p>Basic calculator built using JavaScript.</p>
+        </div>
+        <div class="project">
+            <h3>Portfolio</h3>
+            <p>Personal portfolio website showcasing my skills.</p>
+        </div>
+    </div>
+</section>
+
+<section id="resume" class="resume">
+    <h2 class="section-title">Resume</h2>
+    <a href="c:\Users\SURIYA\OneDrive\Documents\Resume for Idea.docx">Download Resume (PDF)</a>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title" style="color:white;">Contact Me</h2>
+    <p>Email: 25cs228@rmkec.ac.in</p>
+    <p>Phone: +91 8438502439</p>
+</section>
+
+<footer>
+    <p>© 2026 M.Suriyanandhini | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
